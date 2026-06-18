@@ -1,0 +1,53 @@
+# ==========================================
+# Python & Virtual Environment
+# ==========================================
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Security / Configuration Secrets
+# ==========================================
+# PENTING: Jangan pernah mengunggah kredensial atau ID ke public repo!
+.env
+.env.*
+
+# ==========================================
+# Data & Database
+# ==========================================
+# Mengabaikan folder data mentah CSV agar ukuran repository tidak membengkak
+data/
+*.csv
+*.db
+*.sqlite3
+
+# ==========================================
+# Apache Airflow Generated Files
+# ==========================================
+logs/
+airflow-webserver.pid
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+
+# ==========================================
+# Output Visualisasi (Streamlit/Matplotlib)
+# ==========================================
+# Mengabaikan gambar grafik yang ter-generate otomatis
+*.png
+*.jpg
+*.jpeg
+# Catatan: Jika Anda ingin mengunggah gambar arsitektur untuk README.md, 
+# Anda bisa mengecualikannya dengan menambahkan tanda seru di bawah ini:
+# !arsitektur_medallion.png
+
+# ==========================================
+# IDE & OS Generated Files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
